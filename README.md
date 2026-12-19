@@ -35,10 +35,8 @@ RESULT:
 The given surface model was completed.
 
 IMAGE:
+<img width="1920" height="1080" alt="Screenshot 2026-12-19 140520" src="https://github.com/user-attachments/assets/6fc3b4c3-7f2e-429b-a29f-5cba5920bfda" />
 
-<img width="1600" height="899" alt="WhatsApp Image 2026-12-10 at 4 06 21 PM" src="https://github.com/user-attachments/assets/8a056cf8-9169-4566-b403-97289ab925ae" />
 
 
-FILE:
-
-https://drive.google.com/file/d/1lc0_Ry21guEHvhHkWS0VxX2y7BB7rQE9/view?usp=drive_link
+FILE:https://drive.google.com/file/d/1_STFYUlzfBBF9BlfTc3CX_mbzYmr-1Tb/view?usp=drivesdk
